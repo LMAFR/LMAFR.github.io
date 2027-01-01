@@ -24,15 +24,7 @@ button{flex:none;font:600 16px Archivo,Arial,sans-serif;cursor:pointer;border:1p
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center;padding-top:clamp(20px,3vw,48px)}
 .hero p{margin-top:20px;font-size:19px}.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{min-height:48px;display:inline-flex;align-items:center;padding:0 20px;border-radius:6px;background:#fff;color:#0a2bd8;font-weight:700;text-decoration:none}.btn:hover{text-decoration:underline}.btn.o{background:none;color:#fff;box-shadow:inset 0 0 0 1px #fff}
-.sheet{background:#fff;color:#111;border:1px solid #b9b9bf;border-radius:10px;overflow:hidden;box-shadow:0 14px 34px #0000001f;color-scheme:light}
-.sheet>div{padding:14px 16px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #cfcfca;font-weight:700}
-table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
-th,td{border-bottom:1px solid #cfcfca;padding:0 10px;height:48px;text-align:right}th{font-weight:600;height:38px;background:#f1f1ee}
-th:first-child,td:first-child{text-align:left;padding-left:16px;line-height:1.2}tr.t td{font-weight:700}
-td.i{padding:0}td input{width:100%;height:48px;border:0;border-inline:1px solid #cfcfca;background:#fff;color:#111;font:inherit;font-size:16px;text-align:right;padding:0 10px}
-td.bad input{background:#ffdfe2;color:#8f0019;box-shadow:inset 0 0 0 2px var(--red)}
-#msg{min-height:78px;font-weight:600;line-height:1.4}#msg.bad{color:#a60d26}
-.note{font-size:14px;color:var(--mut)}.sheet .note{color:#555;border-top:1px solid #cfcfca}
+.note{font-size:14px;color:var(--mut)}
 .job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:20px 48px;border-top:1px solid var(--line);padding:22px 0 44px}
 .job:last-child{padding-bottom:0}.job>div:first-child p{color:var(--mut);margin-top:6px}
 .pts{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px}.pts strong{display:block;font-size:18px;line-height:1.3;margin-bottom:4px}
@@ -40,22 +32,18 @@ td.bad input{background:#ffdfe2;color:#8f0019;box-shadow:inset 0 0 0 2px var(--r
 .proj.r>figure{order:2}.proj.r{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
 figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:8px}figure img{border-radius:10px}.px{image-rendering:pixelated}
 .proj p,.two p{margin-top:12px}.tec{color:var(--mut);font-size:15px}.ln{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:8px}.ln a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--soft);border-radius:10px;overflow:hidden}
-.flow li{padding:20px 16px 24px;border-left:1px solid var(--hair);line-height:1.35;font-size:15px}.flow li:first-child{border:0}.flow b{display:block;font-size:19px;margin-bottom:8px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:32px 48px}.two>div{border-top:1px solid var(--line);padding-top:18px}
 .ide{background:#060c2c;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px #02093a80;font:400 15px/1.5 var(--mono)}
 .ide>p{margin:0!important;display:flex;align-items:center;gap:7px;max-width:none;padding:12px 18px;background:#0c1645;color:#b3c1ee;font-size:14px}.ide>p i{width:11px;height:11px;border-radius:50%;background:#3c4f9c}.ide>p i:nth-child(3){background:var(--cy);margin-right:10px}
 .sk{margin:0;padding:16px 20px 20px}.sk::before{content:"const stack = {";color:#8fa6ff}.sk::after{content:"}";color:#8fa6ff}
 .sk div{display:grid;grid-template-columns:minmax(0,8.4em) minmax(0,1fr);gap:0 14px;padding:7px 0 7px 20px}.sk dt{font-weight:600;color:var(--cy)}.sk dt::after{content:":";color:#8fa6ff}.sk dd{margin:0;color:#f1f5ff}
 .ed{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px}.ed strong{display:block;line-height:1.3}.ed span{color:var(--mut);font-size:15px}
-.try{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px 56px;align-items:center;background:var(--soft)}.try h2{margin-bottom:16px}
 video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px}.vt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px 56px;margin-top:28px}.vt p+p{margin-top:12px}.vt h3{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
 .mail{font-size:clamp(18px,3.1vw,36px);font-weight:700;overflow-wrap:anywhere}.foot{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:20px}
-@media(max-width:860px){.hero,.proj,.proj.r,.job{grid-template-columns:minmax(0,1fr)}.proj.r>figure{order:0}.try,.vt{grid-template-columns:minmax(0,1fr)}.ed{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){header nav{order:3;width:100%;justify-content:space-between}.pts{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:1fr 1fr}.flow li:nth-child(3){border-left:0}.flow li:nth-child(n+3){border-top:1px solid var(--hair)}table{font-size:13px}th,td{padding:0 6px}th:first-child,td:first-child{padding-left:10px}td input{padding:0 5px}.sk div{grid-template-columns:minmax(0,1fr);padding-left:14px}.cards{grid-template-columns:1fr!important}.flux{display:none}header.band{position:relative}}
+@media(max-width:860px){.hero,.proj,.proj.r,.job{grid-template-columns:minmax(0,1fr)}.proj.r>figure{order:0}.vt{grid-template-columns:minmax(0,1fr)}.ed{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){header nav{order:3;width:100%;justify-content:space-between}.pts{grid-template-columns:minmax(0,1fr)}.sk div{grid-template-columns:minmax(0,1fr);padding-left:14px}.cards{grid-template-columns:1fr!important}.flux{display:none}header.band{position:relative}}
 nav{display:flex;gap:0 24px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
 /* Color y movimiento. Solo se animan transform y opacity. */
 header{position:sticky;top:0;z-index:5;background:#0a23c8}header::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--cy);transform:scaleX(0);transform-origin:0 0}
 .hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(62deg,#0a23c8 0%,#0a3cff 45%,#006fe0 66%,#10c6f5 96%);color:#fff;--mut:#dfeaff}
@@ -63,31 +51,32 @@ header{position:sticky;top:0;z-index:5;background:#0a23c8}header::after{content:
 .flux{position:absolute;inset:0 0 34% 45%;overflow:hidden;z-index:-1;font:600 15px var(--mono);color:#fff}.flux span{position:absolute;left:0;opacity:0}
 .br{white-space:nowrap}.br::before,.br::after{color:#7ff0ff;font-weight:600}.br::before{content:"{"}.br::after{content:"}"}
 .hero .ed div{border-top:2px solid #7ff0ff;padding-top:12px}.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px);text-decoration:none}
-h2{color:var(--acc)}.k h2,.try h2{color:inherit}.job{border-top-width:3px}.job h3{color:var(--acc)}
+h2{color:var(--acc)}.k h2{color:inherit}.job{border-top-width:3px}.job h3{color:var(--acc)}
 .cards{gap:16px}.cards>div{background:var(--soft);border-radius:12px;padding:20px;transition:transform .25s}.cards>div:nth-of-type(even){background:var(--soft2)}.cards>div:hover{transform:translateY(-4px)}.cards>p{margin-bottom:8px}
 .ic{display:block;width:30px;height:30px;margin-bottom:12px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.try{background:linear-gradient(100deg,#5cecff,#19cdf8 60%,#2aa6ff);color:#04104a}
-.sheet{position:relative;border:0;box-shadow:0 24px 50px #04308055}.scan{position:absolute;inset:0 auto 0 0;width:90px;padding:0!important;background:linear-gradient(90deg,#0a3cff00,#0a3cff40);border-right:2px solid #0a3cff;opacity:0;pointer-events:none}
 #proyectos{background:linear-gradient(180deg,#060c2c,#0a1c86)}.vf{padding:3px;border-radius:15px;background:linear-gradient(110deg,#0a3cff,#22d8ff);box-shadow:0 20px 70px #0a5cff66}.vf video{border-radius:12px}
 .tec{font-family:var(--mono);font-size:14px}.ln a{color:var(--acc)}.proj figure{overflow:hidden;border-radius:10px}.proj figure img{transition:transform .5s}.proj:hover figure img{transform:scale(1.025)}
-.flow{background:linear-gradient(100deg,#0a23c8,#0a3cff 55%,#0083e6);color:#fff}.flow li{position:relative;overflow:hidden;border-color:#ffffff40!important}.flow li::after{content:"";position:absolute;inset:auto 0 0;height:4px;background:var(--cy);transform:scaleX(0);transform-origin:0 0}
 #contacto{background:linear-gradient(110deg,#0a23c8,#0a3cff 60%,#0083e6);color:#fff}#contacto a{color:#fff}
 @media(prefers-reduced-motion:no-preference){
 .hero .beam{animation:beam 9s ease-in-out infinite alternate}.hero .beam+.beam{animation-duration:13s}
-.flux span{animation:flux 14s linear infinite}.flow li::after{animation:step 6s infinite}.flow li:nth-child(2)::after{animation-delay:.8s}.flow li:nth-child(3)::after{animation-delay:1.6s}.flow li:nth-child(4)::after{animation-delay:2.4s}
+.flux span{animation:flux 14s linear infinite}
 .sk div,.hero .ed div{animation:in .6s backwards}.sk div:nth-child(1){animation-delay:.25s}.sk div:nth-child(2){animation-delay:.4s}.sk div:nth-child(3){animation-delay:.55s}.sk div:nth-child(4){animation-delay:.7s}.sk div:nth-child(5){animation-delay:.85s}.sk div:nth-child(6){animation-delay:1s}
 .pre{opacity:0;transform:translateY(34px)}.pre.l{transform:translateX(-50px)}.pre.r{transform:translateX(50px)}.go{transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
-.go .scan{animation:scan 1.5s .5s ease-in-out}.off,.off *,.off::after{animation-play-state:paused!important}
+.off,.off *,.off::after{animation-play-state:paused!important}
 @supports(animation-timeline:scroll()){header::after{animation:bar linear both;animation-timeline:scroll()}}}
 @keyframes beam{to{transform:translateX(-190px) rotate(28deg)}}
 @keyframes flux{0%{transform:translateX(-4vw);opacity:0}15%,60%{opacity:.55}85%,100%{transform:translateX(50vw);opacity:0}}
-@keyframes step{0%{transform:scaleX(0)}13%,70%{transform:scaleX(1);opacity:1}85%,100%{transform:scaleX(1);opacity:0}}
 @keyframes in{from{opacity:0;transform:translateX(26px)}}
-@keyframes scan{0%{opacity:1;transform:translateX(-90px)}90%{opacity:1}100%{opacity:0;transform:translateX(640px)}}
 @keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media(max-width:860px){.flux{display:none}.hero{background:linear-gradient(200deg,#006fe0,#0a3cff 35%,#0a23c8)}}
 @media print{.pre{opacity:1!important;transform:none!important}}
-.cards.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.tri>div{display:flex;flex-direction:column}.tri p{margin-top:12px}.tri .tec{margin-top:auto;padding-top:16px}.trn{margin:16px 0 clamp(44px,6vw,80px)}@media(max-width:860px){.cards.tri{grid-template-columns:minmax(0,1fr)}}
+.fono{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"ft tel" "say tel" "note tel";grid-template-rows:auto 1fr auto;gap:0 clamp(32px,7vw,110px);background:radial-gradient(70% 70% at 92% 8%,#0092c8,transparent 70%),linear-gradient(120deg,#050b2b 20%,#0a1f9e 65%,#0b3dff);color:#fff;border-radius:16px;padding:clamp(24px,4.5vw,60px);margin-bottom:24px}
+.ft{grid-area:ft}.ft p{margin-top:12px;max-width:34em}.fono .tec,.fono .note{color:#d5e4ff}.fono>.note{grid-area:note}
+.say{grid-area:say;align-self:center;min-height:190px;padding:28px 0}.say b{display:block;font-size:clamp(30px,4.2vw,52px);font-weight:750;font-stretch:118%;line-height:1.1;min-height:1.1em}.say b.w::after{content:"";display:inline-block;width:.09em;height:.85em;margin-left:.08em;background:#4fe0ff;vertical-align:-.08em}.say span{display:block;margin-top:12px;font-size:clamp(17px,1.7vw,21px);color:#d5e4ff;transition:opacity .4s,transform .4s}.say span.h{opacity:0;transform:translateY(6px)}
+.tel{grid-area:tel;width:320px;padding:9px;background:#02051a;border-radius:48px;box-shadow:0 0 0 2px #7fa8ff66,0 30px 60px #0007}.tel video{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:39px;background:#1f4e79}
+.vids>.an{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 40px;align-items:center}.vids>.an figure{margin:0}
+@media(max-width:860px){.fono{grid-template-columns:minmax(0,1fr);grid-template-areas:"ft" "say" "tel" "note";justify-items:center}.ft,.say,.fono>.note{justify-self:stretch}.say{min-height:0;padding:30px 0 20px}.say b{min-height:1.1em;font-size:25px}.say span{min-height:3em}.tel{width:270px;border-radius:41px}.tel video{border-radius:33px}.fono>.note{margin-top:16px}.vids>.an{display:flex;align-items:stretch}.vids>.an figure{margin-bottom:18px}}
+.cards.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:clamp(44px,6vw,80px)}.vids>div{display:flex;flex-direction:column}.vids p{margin-top:12px}.vids .tec{margin-top:auto;padding-top:16px}.vids figure{margin-bottom:18px}.vids video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;background:#050b2b}@media(max-width:860px){.cards.vids{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header class="band k"><b>Alejandro Florido</b>
 <nav><a href="#experiencia" data-en="Experience">Experiencia</a><a href="#proyectos" data-en="Projects">Proyectos</a><a href="#contacto" data-en="Contact">Contacto</a></nav>
@@ -113,21 +102,20 @@ h2{color:var(--acc)}.k h2,.try h2{color:inherit}.job{border-top-width:3px}.job h
 <div style="grid-column:1/-1"><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg><strong data-en="Platform and delivery">Plataforma y despliegue</strong><span data-en="Snowflake database design, servers and CI/CD pipelines, with Docker and Azure.">Diseño de bases de datos en Snowflake, servidores y pipelines CI/CD, con Docker y Azure.</span></div></div></div>
 <div class="job"><div><h3>Management Solutions</h3><p>Data Scientist<br>2021 – 2022, Madrid</p></div><p data-en="Automated market risk processes related to FRTB regulation in Python.">Automatización en Python de procesos de riesgo de mercado relacionados con la regulación FRTB.</p></div>
 </section>
-<section class="band try"><div><h2 data-en="Try a data check">Prueba un control de datos</h2><p data-en="This is the kind of problem I work on: finding which cell doesn’t match the regulator and which total stops adding up. Change a figure and the check runs again.">Este es el tipo de problema en el que trabajo: encontrar qué celda no coincide con el regulador y qué total deja de cuadrar. Cambia una cifra y la comprobación se repite.</p></div>
-<div class="sheet"><div class="top"><span data-en="Own funds, thousands of euros">Fondos propios, miles de euros</span><button id="reset" data-en="Reset">Restaurar</button></div>
-<table><thead><tr><th data-en="Item">Concepto</th><th data-en="Bank">Entidad</th><th data-en="Regulator">Regulador</th></tr></thead><tbody id="rows"></tbody></table>
-<div class="scan" aria-hidden="true"></div><div id="msg" role="status"></div>
-<div class="note" data-en="Edit the bank’s cells to try it. A small demo made for this page, with invented figures.">Edita las celdas de la entidad para probarlo. Es una demo hecha para esta página, con cifras inventadas.</div></div></section>
 <section class="band k" id="proyectos"><h2 data-en="Projects">Proyectos</h2>
 <div class="vf"><video controls playsinline preload="none" poster="img/threadline.jpg" aria-label="Threadline"><source src="video/threadline.mp4" type="video/mp4"></video></div>
 <div class="vt"><div><h3>Threadline</h3><p class="tec">Rust, egui, WebAssembly</p></div><div><p data-en="My private viewer for European Banking Authority (EBA) regulatory reports, built in Rust. It opens each report as a familiar table or in 3D, compares sheets and points to the cell where an error is.">Mi visor privado de informes regulatorios de la Autoridad Bancaria Europea (EBA), hecho en Rust. Abre cada informe como una tabla conocida o en 3D, compara hojas y señala la celda donde está el error.</p>
 <p data-en="It is a prototype based on <a href='https://github.com/storytold/gridcraft'>GridCraft</a>, an open-source spreadsheet. Some scenes, such as the submission to the regulator, are simulated, and the code is not public.">Es un prototipo basado en <a href="https://github.com/storytold/gridcraft">GridCraft</a>, una hoja de cálculo de código abierto. Algunas escenas, como el envío al regulador, son simuladas, y el código no es público.</p>
 <p class="note" data-en="Video in Spanish, made entirely with AI and inspired by the GPT 6.3 trailer.">Vídeo hecho totalmente con IA e inspirado en el tráiler de GPT 6.3.</p></div></div></section>
 <section class="band"><h2 data-en="More projects of my own">Más proyectos propios</h2>
-<div class="cards tri"><div><h3 data-en="Time clock">Control horario</h3><p data-en="A personal prototype for Spain’s legal duty to record working hours. Employees clock in from their phone, even offline, and request absences. Managers correct records without deleting the original and export the working-time log as PDF or CSV.">Prototipo personal para la obligación legal de registrar la jornada en España. Los empleados fichan desde el móvil, incluso sin conexión, y piden ausencias. Los responsables corrigen registros sin borrar el original y exportan la jornada en PDF o CSV.</p><p class="tec">TypeScript, React, Expo, Fastify, PostgreSQL, Docker</p></div>
-<div><h3 data-en="Agent control center">Centro de agentes</h3><p data-en="I send a Telegram message and it works out which project it is about. One agent plans the change, another writes it, and the branch is deployed so I can try it. From the chat I approve or discard it.">Envío un mensaje por Telegram y averigua de qué proyecto hablo. Un agente planifica el cambio, otro lo programa y la rama se despliega para que la pruebe. Desde el chat la apruebo o la descarto.</p><p class="tec">TypeScript, Claude Agent SDK, Telegram, GitHub, Docker</p></div>
-<div><h3>Vizible</h3><p data-en="Storage for sensitive documents. Files are encrypted in the browser before upload, and downloading one takes its password and a code sent by email. Downloaded images and PDFs carry a watermark.">Almacén de documentos sensibles. Los archivos se cifran en el navegador antes de subirse y, para descargarlos, hacen falta su contraseña y un código enviado por correo. Las imágenes y los PDF descargados llevan marca de agua.</p><p class="tec">React, JavaScript, FastAPI, Supabase, Clerk</p></div></div>
-<p class="note trn" data-en="The code of these three projects is private.">El código de estos tres proyectos es privado.</p>
+<article class="fono"><div class="ft"><h3 data-en="Time clock">Control horario</h3><p data-en="A personal prototype for Spain’s legal duty to record working hours. Employees clock in from their phone, even offline, and request absences. Managers correct records without deleting the original and export the working-time log as PDF or CSV.">Prototipo personal para la obligación legal de registrar la jornada en España. Los empleados fichan desde el móvil, incluso sin conexión, y piden ausencias. Los responsables corrigen registros sin borrar el original y exportan la jornada en PDF o CSV.</p><p class="tec">TypeScript, React, Expo, Fastify, PostgreSQL, Docker</p><p class="note" data-en="Private code.">Código privado.</p></div>
+<div class="say" aria-hidden="true"><b id="sayb"></b><span id="says"></span></div>
+<figure class="tel"><video id="fv" controls muted playsinline preload="none" poster="img/control-horario.jpg" width="390" height="844" aria-label="Demo de Control horario en un móvil"><source src="video/control-horario.mp4" type="video/mp4"></video></figure>
+<p class="note" data-en="The real app with made-up data, no sound.">Aplicación real con datos inventados, sin audio.</p></article>
+<div class="cards vids"><div><figure><video controls muted playsinline preload="none" poster="img/agentes.jpg" width="1280" height="720" aria-label="Demo de Centro de agentes"><source src="video/agentes.mp4" type="video/mp4"></video><figcaption data-en="Simulation of how it works, in Spanish, no sound.">Simulación de cómo funciona, sin audio.</figcaption></figure><h3 data-en="Agent control center">Centro de agentes</h3><p data-en="I send a Telegram message and it works out which project it is about. One agent plans the change, another writes it, and the branch is deployed so I can try it. From the chat I approve or discard it.">Envío un mensaje por Telegram y averigua de qué proyecto hablo. Un agente planifica el cambio, otro lo programa y la rama se despliega para que la pruebe. Desde el chat la apruebo o la descarto.</p><p class="tec">TypeScript, Claude Agent SDK, Telegram, GitHub, Docker</p><p class="note" data-en="Private code.">Código privado.</p></div>
+<div><figure><video controls muted playsinline preload="none" poster="img/vizible.jpg" width="1280" height="720" aria-label="Demo de Vizible"><source src="video/vizible.mp4" type="video/mp4"></video><figcaption data-en="The real app with made-up data, in Spanish, no sound.">Aplicación real con datos inventados, sin audio.</figcaption></figure><h3>Vizible</h3><p data-en="Storage for sensitive documents. Files are encrypted in the browser before upload, and downloading one takes its password and a code sent by email. Downloaded images and PDFs carry a watermark.">Almacén de documentos sensibles. Los archivos se cifran en el navegador antes de subirse y, para descargarlos, hacen falta su contraseña y un código enviado por correo. Las imágenes y los PDF descargados llevan marca de agua.</p><p class="tec">React, JavaScript, FastAPI, Supabase, Clerk</p><p class="note" data-en="Private code.">Código privado.</p></div>
+<div class="an"><figure><video controls muted playsinline preload="none" poster="img/voz.jpg" width="1280" height="720" aria-label="Demo de voice-issue"><source src="video/voz.mp4" type="video/mp4"></video><figcaption data-en="Simulation of how it works, in Spanish, no sound.">Simulación de cómo funciona, sin audio.</figcaption></figure><div><h3>voice-issue</h3><p data-en="From a spoken sentence to a pull request. A server watches the repositories, checks permissions and starts a coding agent on its own branch for each issue.">De una frase hablada a un pull request. Un servidor vigila los repositorios, comprueba los permisos y lanza un agente de programación en su propia rama para cada issue.</p>
+<p class="tec">Python, faster-whisper, GitHub, Claude Code</p><div class="ln"><a href="https://github.com/LMAFR/voice-ai-workflow" data-en="View code">Ver código</a></div></div></div></div>
 <article class="proj"><figure><img src="img/dancersdeck.png" width="1280" height="720" alt="DancersDeck: tres gráficas de intensidad de instrumental, voz y percusión junto al vídeo"><figcaption data-en="Actual interface, loaded with sample audio data.">Interfaz real, cargada con datos de audio de ejemplo.</figcaption></figure>
 <div><h3>DancersDeck</h3><p data-en="A tool for dancers to review their videos against the music. It splits the song into instrumental, voice and percussion, draws the intensity of each one and overlays the Brazilian Zouk step grid.">Herramienta para que los bailarines revisen sus vídeos contra la música. Separa la canción en instrumental, voz y percusión, dibuja la intensidad de cada parte y superpone la rejilla de pasos de zouk brasileño.</p>
 <p data-en="The hard part was keeping video and three audio tracks in sync, especially in Safari on iPhone.">Lo difícil fue mantener sincronizados el vídeo y tres pistas de audio, sobre todo en Safari para iPhone.</p>
@@ -135,9 +123,6 @@ h2{color:var(--acc)}.k h2,.try h2{color:inherit}.job{border-top-width:3px}.job h
 <article class="proj r"><figure><img class="px" src="img/sunward.png" width="760" height="507" alt="Sunward: el protagonista ante la entrada de un santuario en pixel art"></figure>
 <div><h3>Sunward</h3><p data-en="A browser role-playing game in the style of the Game Boy Advance, with towns, conditional dialogue and block puzzles. Maps and dialogue live in JSON, so the story grows without touching the engine.">Juego de rol para navegador al estilo de Game Boy Advance, con pueblos, diálogos condicionales y puzles de bloques. Los mapas y diálogos viven en JSON, así que la historia crece sin tocar el motor.</p>
 <p class="tec">TypeScript, Phaser, Vite, Playwright</p><div class="ln"><a href="https://lmafr.github.io/sunward/" data-en="Play">Jugar</a><a href="https://github.com/LMAFR/sunward" data-en="View code">Ver código</a></div></div></article>
-<article class="proj"><ol class="flow live"><li><b data-en="Voice">Voz</b><span data-en="I dictate the request">Dicto la petición</span></li><li><b>Whisper</b><span data-en="Transcribes it locally">La transcribe en local</span></li><li><b>Issue</b><span data-en="Opened on GitHub">Se abre en GitHub</span></li><li><b>Claude Code</b><span data-en="Prepares the pull request">Prepara el pull request</span></li></ol>
-<div><h3>voice-issue</h3><p data-en="From a spoken sentence to a pull request. A server watches the repositories, checks permissions and starts a coding agent on its own branch for each issue.">De una frase hablada a un pull request. Un servidor vigila los repositorios, comprueba los permisos y lanza un agente de programación en su propia rama para cada issue.</p>
-<p class="tec">Python, faster-whisper, GitHub, Claude Code</p><div class="ln"><a href="https://github.com/LMAFR/voice-ai-workflow" data-en="View code">Ver código</a></div></div></article>
 <div class="two"><div><h3>Origins</h3><p data-en="Measures how well a dancer keeps time: it detects the beat in the audio and the footsteps in the video, aligns them and scores the difference.">Mide si un bailarín va a tiempo: detecta el pulso en el audio y las pisadas en el vídeo, los alinea y puntúa la diferencia.</p><p class="tec">Python, MediaPipe, librosa, Streamlit</p><div class="ln"><a href="https://github.com/LMAFR/origins" data-en="View code">Ver código</a></div></div>
 <div><h3>TSender</h3><p data-en="A token airdrop form, built as course practice. I replaced the course’s wallet tests with a mocked wallet and a local blockchain so they run reliably.">Formulario para repartir tokens, hecho como práctica de un curso. Cambié sus pruebas con wallet por una simulada y una blockchain local para que fueran fiables.</p><p class="tec">Next.js, TypeScript, Wagmi, Anvil, Playwright</p><div class="ln"><a href="https://github.com/LMAFR/Web3---TSender" data-en="View code">Ver código</a></div></div></div>
 </section>
@@ -146,33 +131,27 @@ h2{color:var(--acc)}.k h2,.try h2{color:inherit}.job{border-top-width:3px}.job h
 <div class="foot ln"><a href="https://www.linkedin.com/in/alejandro-florido-reyes/">LinkedIn</a><a href="https://github.com/LMAFR">GitHub</a></div></footer>
 <script>{
 const $=i=>document.getElementById(i),T=[...document.querySelectorAll('[data-en]')];T.forEach(e=>e.dataset.es=e.innerHTML);
-// c: total = suma de esas filas
-const R=[{es:'CET1',en:'CET1',b:1204500,r:1240500},{es:'AT1',en:'AT1',b:150000,r:150000},{es:'Tier 1',en:'Tier 1',b:1390500,r:1390500,c:[0,1]},{es:'Tier 2',en:'Tier 2',b:210000,r:210000},{es:'Total',en:'Total',b:1600500,r:1600500,c:[2,3]}];
-let L='es',V=R.map(r=>r.b);
-const f=n=>n.toLocaleString(L=='es'?'es-ES':'en-GB');
-function check(){
- const d=R.map((r,i)=>V[i]!==r.r),s=R.map((r,i)=>r.c&&r.c.reduce((a,j)=>a+V[j],0)!==V[i]),m=[];
- R.forEach((r,i)=>{$('c'+i).parentNode.className='i'+(d[i]||s[i]?' bad':'');$('c'+i).setAttribute('aria-invalid',!!(d[i]||s[i]));
-  const x=f(Math.abs(V[i]-r.r));
-  if(d[i])m.push(L=='es'?`${r.es} difiere del regulador en ${x}.`:`${r.en} differs from the regulator by ${x}.`);
-  if(s[i])m.push(L=='es'?`${r.es} no coincide con la suma de ${r.c.map(j=>R[j].es).join(' y ')}.`:`${r.en} does not match the sum of ${r.c.map(j=>R[j].en).join(' and ')}.`)});
- $('msg').className=m.length?'bad':'';
- $('msg').textContent=m.length?m.slice(0,3).join(' ')+(m.length>3?(L=='es'?` Y ${m.length-3} más.`:` And ${m.length-3} more.`):''):L=='es'?'Todo cuadra. Listo para enviar.':'Everything adds up. Ready to submit.'}
-function rows(){$('rows').innerHTML=R.map((r,i)=>`<tr${r.c?' class="t"':''}><td>${r[L]}</td><td class="i"><input id="c${i}" inputmode="numeric" autocomplete="off" aria-label="${r[L]}, ${L=='es'?'entidad':'bank'}" value="${f(V[i])}"></td><td>${f(r.r)}</td></tr>`).join('');check()}
-$('rows').addEventListener('input',e=>{V[+e.target.id.slice(1)]=+e.target.value.replace(/\D/g,'').slice(0,12);check()});
-$('rows').addEventListener('focusout',e=>{if(e.target.id)e.target.value=f(V[+e.target.id.slice(1)])});
-$('reset').onclick=()=>{V=R.map(r=>r.b);rows()};
-function lang(l){L=l;document.documentElement.lang=l;T.forEach(e=>e.innerHTML=e.dataset[l]);$('lang').textContent=l=='es'?'English':'Español';$('lang').lang=l=='es'?'en':'es';rows()}
+let L='es';
+// Frases junto al móvil: cambian según el segundo del vídeo.
+const SAY=[[0,'Fichar con un toque','La jornada empieza a contar al momento.','Clock in with one tap','The working day starts counting right away.'],[4.6,'También sin conexión','El fichaje se guarda en el móvil y se envía al volver la red.','Offline too','The entry is saved on the phone and sent when the network returns.'],[9.1,'Las pausas se descuentan','Al volver, el contador sigue donde estaba.','Breaks are left out','After the break, the counter picks up where it stopped.'],[12.1,'Pedir vacaciones','Con los días que quedan siempre a la vista.','Request time off','With the remaining days always in view.'],[20,'Historial de la jornada','Cada día, con sus horas y sus pausas.','Working-time history','Every day, with its hours and breaks.'],[24.8,'','','','']];
+let sk='',stm;const calm=matchMedia('(prefers-reduced-motion:reduce)');
+function say(){const t=$('fv').currentTime,r=SAY.filter(x=>x[0]<=t).pop(),k=r[0]+L;if(k==sk)return;const first=!sk;sk=k;
+ const o=L=='es'?1:3,b=$('sayb'),n=$('says'),h=r[o];clearInterval(stm);n.textContent=r[o+1];
+ if(first||calm.matches||!h){b.textContent=h;b.className=n.className='';return}
+ let i=0;b.textContent='';b.className='w';n.className='h';
+ stm=setInterval(()=>{b.textContent=h.slice(0,++i);if(i>=h.length){clearInterval(stm);b.className=n.className=''}},34)}
+['timeupdate','seeking','seeked'].forEach(e=>$('fv').addEventListener(e,say));
+function lang(l){L=l;document.documentElement.lang=l;T.forEach(e=>e.innerHTML=e.dataset[l]);$('lang').textContent=l=='es'?'English':'Español';$('lang').lang=l=='es'?'en':'es';say()}
 const go=()=>{const h=location.hash.slice(1);if(h=='en'||h=='es')lang(h)};
 $('lang').onclick=()=>{const l=L=='es'?'en':'es';lang(l);try{history.replaceState(null,'','#'+l)}catch{}};
-addEventListener('hashchange',go);rows();go();
+addEventListener('hashchange',go);say();go();
 // Movimiento: nada se oculta si el visitante prefiere menos animaciones o falta soporte.
 if(window.IntersectionObserver&&matchMedia('(prefers-reduced-motion:no-preference)').matches){
  $('flux').innerHTML=['1.240.500','C 01.00','0020','150.000','F 20.04','210.000','0140','{ }','1.600.500','XBRL'].map((t,i)=>`<span style="top:${6+i*9.3}%;animation-delay:${-(i*5.3%14)}s">${t}</span>`).join('');
  const live=new IntersectionObserver(a=>a.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));
  document.querySelectorAll('.live').forEach(e=>live.observe(e));
  const show=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting){show.unobserve(e.target);e.target.classList.add('go');e.target.classList.remove('pre');setTimeout(()=>{e.target.style.transitionDelay=''},900)}}),{rootMargin:'0px 0px 30px 0px',threshold:.05});
- document.querySelectorAll('main h2,.cards>*,.sheet,.try>div:first-child,.vf,.vt>div,.proj>*,.two>div,#contacto>*').forEach(e=>{
+ document.querySelectorAll('main h2,.cards>*,.vf,.fono,.vt>div,.proj>*,.two>div,#contacto>*').forEach(e=>{
   if(e.getBoundingClientRect().top<innerHeight)return;
   const p=e.closest('.proj'),wide=innerWidth>860;
   e.classList.add('pre');if(p&&wide)e.classList.add(e.offsetLeft<innerWidth/3?'l':'r');
